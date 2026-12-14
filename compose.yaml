@@ -1,0 +1,13 @@
+name: game-sentiment-intelligence
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - reports:/app/data
+      - models:/app/.models
+    init: true
+volumes:
+  reports:
+  models:

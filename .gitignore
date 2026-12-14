@@ -1,0 +1,16 @@
+.venv/
+.tools/
+.models/
+data/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+.DS_Store
+*.log
+*.local.*
+.playwright/
+.codex/
+docs/interview.md
+*.sqlite3*

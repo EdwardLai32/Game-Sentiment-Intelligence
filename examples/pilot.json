@@ -1,0 +1,7047 @@
+[
+  {
+    "appid": 730,
+    "name": "Counter-Strike 2",
+    "pipeline": "steam-en-v1-d616e2bdfc",
+    "analyzed_at": "2026-12-14T03:57:03.050704+00:00",
+    "weeks_requested": 16,
+    "per_week": 80,
+    "weekly": [
+      {
+        "start": "2026-08-24",
+        "n": 80,
+        "recommended": 63,
+        "hidden": 10,
+        "positive_count": 36,
+        "negative_count": 21,
+        "neutral_count": 23,
+        "aspects": {
+          "Fair play": 14,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.7875,
+        "mixed": 0.15873015873015872,
+        "negative": 0.2628773065254791,
+        "selection": {
+          "matching": 4916,
+          "positive": 3854,
+          "fetched": 300,
+          "edited": 12,
+          "empty": 0,
+          "eligible": 288,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 21,
+              "recommended": 18,
+              "hidden": 3
+            },
+            "50–200h": {
+              "n": 21,
+              "recommended": 16,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 30,
+              "recommended": 21,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 10
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 41,
+              "recommended": 34,
+              "hidden": 1
+            },
+            "No": {
+              "n": 39,
+              "recommended": 29,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-08-31",
+        "n": 80,
+        "recommended": 64,
+        "hidden": 14,
+        "positive_count": 29,
+        "negative_count": 28,
+        "neutral_count": 23,
+        "aspects": {
+          "Fair play": 15,
+          "Matchmaking": 1,
+          "Bugs & crashes": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.8,
+        "mixed": 0.21875,
+        "negative": 0.3390195653337287,
+        "selection": {
+          "matching": 4933,
+          "positive": 3986,
+          "fetched": 299,
+          "edited": 14,
+          "empty": 0,
+          "eligible": 285,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 10,
+              "recommended": 10,
+              "hidden": 3
+            },
+            "10–50h": {
+              "n": 18,
+              "recommended": 13,
+              "hidden": 3
+            },
+            "50–200h": {
+              "n": 25,
+              "recommended": 23,
+              "hidden": 5
+            },
+            "200h+": {
+              "n": 26,
+              "recommended": 17,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 14
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 14
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 14
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 41,
+              "recommended": 36,
+              "hidden": 3
+            },
+            "No": {
+              "n": 39,
+              "recommended": 28,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 14
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-07",
+        "n": 80,
+        "recommended": 54,
+        "hidden": 7,
+        "positive_count": 29,
+        "negative_count": 27,
+        "neutral_count": 24,
+        "aspects": {
+          "Fair play": 15,
+          "Community": 2,
+          "Bugs & crashes": 2,
+          "Matchmaking": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.675,
+        "mixed": 0.12962962962962962,
+        "negative": 0.3306598157098051,
+        "selection": {
+          "matching": 4591,
+          "positive": 3617,
+          "fetched": 300,
+          "edited": 6,
+          "empty": 0,
+          "eligible": 294,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 20,
+              "recommended": 17,
+              "hidden": 2
+            },
+            "50–200h": {
+              "n": 12,
+              "recommended": 9,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 41,
+              "recommended": 21,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 54,
+              "hidden": 7
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 54,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 54,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 42,
+              "recommended": 34,
+              "hidden": 1
+            },
+            "No": {
+              "n": 38,
+              "recommended": 20,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 54,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-14",
+        "n": 80,
+        "recommended": 63,
+        "hidden": 11,
+        "positive_count": 36,
+        "negative_count": 24,
+        "neutral_count": 20,
+        "aspects": {
+          "Fair play": 8,
+          "Matchmaking": 1,
+          "Pricing & purchases": 1,
+          "Community": 1,
+          "Performance": 1,
+          "Bugs & crashes": 1
+        },
+        "rate": 0.7875,
+        "mixed": 0.1746031746031746,
+        "negative": 0.2738464837311767,
+        "selection": {
+          "matching": 4460,
+          "positive": 3266,
+          "fetched": 300,
+          "edited": 13,
+          "empty": 0,
+          "eligible": 287,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 14,
+              "recommended": 13,
+              "hidden": 2
+            },
+            "10–50h": {
+              "n": 20,
+              "recommended": 18,
+              "hidden": 3
+            },
+            "50–200h": {
+              "n": 12,
+              "recommended": 10,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 33,
+              "recommended": 21,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 11
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 46,
+              "recommended": 38,
+              "hidden": 3
+            },
+            "No": {
+              "n": 34,
+              "recommended": 25,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-21",
+        "n": 80,
+        "recommended": 64,
+        "hidden": 12,
+        "positive_count": 31,
+        "negative_count": 23,
+        "neutral_count": 26,
+        "aspects": {
+          "Fair play": 11,
+          "Bugs & crashes": 2,
+          "Servers": 1,
+          "Matchmaking": 1,
+          "Community": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.8,
+        "mixed": 0.1875,
+        "negative": 0.3052863128250465,
+        "selection": {
+          "matching": 5244,
+          "positive": 4023,
+          "fetched": 300,
+          "edited": 13,
+          "empty": 0,
+          "eligible": 287,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 13,
+              "recommended": 12,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 20,
+              "recommended": 18,
+              "hidden": 5
+            },
+            "50–200h": {
+              "n": 20,
+              "recommended": 17,
+              "hidden": 4
+            },
+            "200h+": {
+              "n": 27,
+              "recommended": 17,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 12
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 12
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 12
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 41,
+              "recommended": 37,
+              "hidden": 1
+            },
+            "No": {
+              "n": 39,
+              "recommended": 27,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 12
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-28",
+        "n": 80,
+        "recommended": 59,
+        "hidden": 12,
+        "positive_count": 29,
+        "negative_count": 28,
+        "neutral_count": 23,
+        "aspects": {
+          "Fair play": 14,
+          "Pricing & purchases": 2,
+          "Performance": 1,
+          "Servers": 1,
+          "Gameplay": 1,
+          "Community": 1
+        },
+        "rate": 0.7375,
+        "mixed": 0.2033898305084746,
+        "negative": 0.34514577997324525,
+        "selection": {
+          "matching": 4490,
+          "positive": 3409,
+          "fetched": 300,
+          "edited": 8,
+          "empty": 2,
+          "eligible": 290,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 10,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 18,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 22,
+              "recommended": 16,
+              "hidden": 4
+            },
+            "200h+": {
+              "n": 30,
+              "recommended": 20,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 12
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 12
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 12
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 39,
+              "hidden": 1
+            },
+            "No": {
+              "n": 37,
+              "recommended": 20,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 12
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-05",
+        "n": 80,
+        "recommended": 60,
+        "hidden": 9,
+        "positive_count": 30,
+        "negative_count": 26,
+        "neutral_count": 24,
+        "aspects": {
+          "Fair play": 14,
+          "Pricing & purchases": 2,
+          "Balance & updates": 2,
+          "Community": 1,
+          "Gameplay": 1,
+          "Servers": 1,
+          "Matchmaking": 1
+        },
+        "rate": 0.75,
+        "mixed": 0.15,
+        "negative": 0.3230432151118293,
+        "selection": {
+          "matching": 4357,
+          "positive": 3378,
+          "fetched": 300,
+          "edited": 10,
+          "empty": 1,
+          "eligible": 289,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 4,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 16,
+              "recommended": 15,
+              "hidden": 2
+            },
+            "50–200h": {
+              "n": 23,
+              "recommended": 21,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 36,
+              "recommended": 21,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 9
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 38,
+              "hidden": 1
+            },
+            "No": {
+              "n": 37,
+              "recommended": 22,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-12",
+        "n": 80,
+        "recommended": 64,
+        "hidden": 10,
+        "positive_count": 44,
+        "negative_count": 22,
+        "neutral_count": 14,
+        "aspects": {
+          "Fair play": 13,
+          "Matchmaking": 3,
+          "Community": 2,
+          "Pricing & purchases": 1,
+          "Performance": 1,
+          "Bugs & crashes": 1,
+          "Servers": 1
+        },
+        "rate": 0.8,
+        "mixed": 0.15625,
+        "negative": 0.27289178184000773,
+        "selection": {
+          "matching": 4859,
+          "positive": 4043,
+          "fetched": 300,
+          "edited": 5,
+          "empty": 0,
+          "eligible": 295,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 10,
+              "recommended": 6,
+              "hidden": 2
+            },
+            "10–50h": {
+              "n": 33,
+              "recommended": 30,
+              "hidden": 4
+            },
+            "50–200h": {
+              "n": 15,
+              "recommended": 13,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 22,
+              "recommended": 15,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 10
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 26,
+              "recommended": 23,
+              "hidden": 2
+            },
+            "No": {
+              "n": 54,
+              "recommended": 41,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-19",
+        "n": 80,
+        "recommended": 69,
+        "hidden": 10,
+        "positive_count": 43,
+        "negative_count": 17,
+        "neutral_count": 20,
+        "aspects": {
+          "Fair play": 7,
+          "Community": 2,
+          "Performance": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.8625,
+        "mixed": 0.14492753623188406,
+        "negative": 0.21976422534207812,
+        "selection": {
+          "matching": 4589,
+          "positive": 3835,
+          "fetched": 300,
+          "edited": 6,
+          "empty": 1,
+          "eligible": 293,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 6,
+              "hidden": 2
+            },
+            "10–50h": {
+              "n": 25,
+              "recommended": 25,
+              "hidden": 2
+            },
+            "50–200h": {
+              "n": 13,
+              "recommended": 12,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 35,
+              "recommended": 26,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 69,
+              "hidden": 10
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 69,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 69,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 38,
+              "hidden": 3
+            },
+            "No": {
+              "n": 37,
+              "recommended": 31,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 69,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-26",
+        "n": 80,
+        "recommended": 65,
+        "hidden": 7,
+        "positive_count": 39,
+        "negative_count": 17,
+        "neutral_count": 24,
+        "aspects": {
+          "Fair play": 7,
+          "Servers": 1,
+          "Matchmaking": 1,
+          "Community": 1,
+          "Balance & updates": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.8125,
+        "mixed": 0.1076923076923077,
+        "negative": 0.21679293911147396,
+        "selection": {
+          "matching": 3563,
+          "positive": 2777,
+          "fetched": 300,
+          "edited": 7,
+          "empty": 1,
+          "eligible": 292,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 21,
+              "recommended": 17,
+              "hidden": 2
+            },
+            "50–200h": {
+              "n": 19,
+              "recommended": 15,
+              "hidden": 2
+            },
+            "200h+": {
+              "n": 31,
+              "recommended": 24,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 7
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 41,
+              "recommended": 40,
+              "hidden": 1
+            },
+            "No": {
+              "n": 39,
+              "recommended": 25,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-02",
+        "n": 80,
+        "recommended": 66,
+        "hidden": 5,
+        "positive_count": 40,
+        "negative_count": 14,
+        "neutral_count": 26,
+        "aspects": {
+          "Fair play": 10,
+          "Community": 4,
+          "Servers": 1,
+          "Matchmaking": 1,
+          "Gameplay": 1,
+          "Bugs & crashes": 1,
+          "Balance & updates": 1
+        },
+        "rate": 0.825,
+        "mixed": 0.07575757575757576,
+        "negative": 0.1979917933116667,
+        "selection": {
+          "matching": 3870,
+          "positive": 3208,
+          "fetched": 300,
+          "edited": 5,
+          "empty": 0,
+          "eligible": 295,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 8,
+              "recommended": 6,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 16,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 19,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 36,
+              "recommended": 29,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 5
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 38,
+              "recommended": 35,
+              "hidden": 1
+            },
+            "No": {
+              "n": 42,
+              "recommended": 31,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-09",
+        "n": 80,
+        "recommended": 61,
+        "hidden": 8,
+        "positive_count": 24,
+        "negative_count": 23,
+        "neutral_count": 33,
+        "aspects": {
+          "Fair play": 9,
+          "Matchmaking": 2,
+          "Servers": 2,
+          "Performance": 2,
+          "Balance & updates": 2,
+          "Bugs & crashes": 1,
+          "Gameplay": 1
+        },
+        "rate": 0.7625,
+        "mixed": 0.13114754098360656,
+        "negative": 0.3044332845893223,
+        "selection": {
+          "matching": 4248,
+          "positive": 3579,
+          "fetched": 300,
+          "edited": 6,
+          "empty": 2,
+          "eligible": 292,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 16,
+              "recommended": 12,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 14,
+              "recommended": 13,
+              "hidden": 2
+            },
+            "200h+": {
+              "n": 43,
+              "recommended": 29,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 61,
+              "hidden": 8
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 61,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 61,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 39,
+              "hidden": 2
+            },
+            "No": {
+              "n": 37,
+              "recommended": 22,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 61,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-16",
+        "n": 80,
+        "recommended": 64,
+        "hidden": 9,
+        "positive_count": 39,
+        "negative_count": 21,
+        "neutral_count": 20,
+        "aspects": {
+          "Fair play": 10,
+          "Community": 2,
+          "Servers": 1,
+          "Balance & updates": 1,
+          "Matchmaking": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.8,
+        "mixed": 0.140625,
+        "negative": 0.26518449145078193,
+        "selection": {
+          "matching": 3079,
+          "positive": 2513,
+          "fetched": 300,
+          "edited": 3,
+          "empty": 1,
+          "eligible": 296,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 6,
+              "recommended": 6,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 12,
+              "recommended": 12,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 24,
+              "recommended": 20,
+              "hidden": 2
+            },
+            "200h+": {
+              "n": 38,
+              "recommended": 26,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 9
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 36,
+              "recommended": 32,
+              "hidden": 0
+            },
+            "No": {
+              "n": 44,
+              "recommended": 32,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-23",
+        "n": 80,
+        "recommended": 62,
+        "hidden": 6,
+        "positive_count": 41,
+        "negative_count": 17,
+        "neutral_count": 22,
+        "aspects": {
+          "Fair play": 6,
+          "Matchmaking": 3,
+          "Bugs & crashes": 2,
+          "Community": 2,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.775,
+        "mixed": 0.0967741935483871,
+        "negative": 0.23507822715037036,
+        "selection": {
+          "matching": 3677,
+          "positive": 3163,
+          "fetched": 300,
+          "edited": 3,
+          "empty": 0,
+          "eligible": 297,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 10,
+              "recommended": 10,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 14,
+              "recommended": 12,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 22,
+              "recommended": 19,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 34,
+              "recommended": 21,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 49,
+              "recommended": 41,
+              "hidden": 0
+            },
+            "No": {
+              "n": 31,
+              "recommended": 21,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-30",
+        "n": 80,
+        "recommended": 58,
+        "hidden": 5,
+        "positive_count": 35,
+        "negative_count": 19,
+        "neutral_count": 26,
+        "aspects": {
+          "Fair play": 7,
+          "Matchmaking": 2,
+          "Performance": 1,
+          "Servers": 1
+        },
+        "rate": 0.725,
+        "mixed": 0.08620689655172414,
+        "negative": 0.25556981133413503,
+        "selection": {
+          "matching": 2287,
+          "positive": 1830,
+          "fetched": 300,
+          "edited": 3,
+          "empty": 1,
+          "eligible": 296,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 5,
+              "recommended": 4,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 11,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 20,
+              "recommended": 14,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 43,
+              "recommended": 31,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 58,
+              "hidden": 5
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 58,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 58,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 37,
+              "hidden": 1
+            },
+            "No": {
+              "n": 37,
+              "recommended": 21,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 58,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-12-07",
+        "n": 80,
+        "recommended": 64,
+        "hidden": 7,
+        "positive_count": 39,
+        "negative_count": 18,
+        "neutral_count": 23,
+        "aspects": {
+          "Fair play": 10,
+          "Pricing & purchases": 4,
+          "Matchmaking": 2,
+          "Performance": 1,
+          "Bugs & crashes": 1,
+          "Servers": 1,
+          "Community": 1,
+          "Gameplay": 1
+        },
+        "rate": 0.8,
+        "mixed": 0.109375,
+        "negative": 0.24457751885347534,
+        "selection": {
+          "matching": 1851,
+          "positive": 1454,
+          "fetched": 300,
+          "edited": 0,
+          "empty": 0,
+          "eligible": 300,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 2,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 12,
+              "recommended": 10,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 23,
+              "recommended": 21,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 41,
+              "recommended": 30,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 7
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 39,
+              "hidden": 3
+            },
+            "No": {
+              "n": 37,
+              "recommended": 25,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      }
+    ],
+    "device": "CUDA · NVIDIA GeForce RTX 4090",
+    "run": {
+      "new_reviews": 1280,
+      "cached_weeks": 0,
+      "elapsed_seconds": 22.52
+    },
+    "diagnostics_schema": "review-cohorts-1",
+    "diagnostics_captured_at": "2026-12-14T04:13:46.507720+00:00"
+  },
+  {
+    "appid": 413150,
+    "name": "Stardew Valley",
+    "pipeline": "steam-en-v1-d616e2bdfc",
+    "analyzed_at": "2026-12-14T03:58:42.178979+00:00",
+    "weeks_requested": 16,
+    "per_week": 80,
+    "weekly": [
+      {
+        "start": "2026-08-24",
+        "n": 80,
+        "recommended": 78,
+        "hidden": 4,
+        "positive_count": 64,
+        "negative_count": 4,
+        "neutral_count": 12,
+        "aspects": {
+          "Community": 1
+        },
+        "rate": 0.975,
+        "mixed": 0.05128205128205128,
+        "negative": 0.05925610109406989,
+        "selection": {
+          "matching": 620,
+          "positive": 603,
+          "fetched": 299,
+          "edited": 6,
+          "empty": 1,
+          "eligible": 292,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 8,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 34,
+              "recommended": 34,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 19,
+              "recommended": 18,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 19,
+              "recommended": 19,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 69,
+              "recommended": 68,
+              "hidden": 3
+            },
+            "No": {
+              "n": 11,
+              "recommended": 10,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 77,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 78,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 33,
+              "recommended": 31,
+              "hidden": 0
+            },
+            "No": {
+              "n": 47,
+              "recommended": 47,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 78,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-08-31",
+        "n": 80,
+        "recommended": 77,
+        "hidden": 2,
+        "positive_count": 56,
+        "negative_count": 4,
+        "neutral_count": 20,
+        "aspects": {
+          "Pricing & purchases": 1
+        },
+        "rate": 0.9625,
+        "mixed": 0.025974025974025976,
+        "negative": 0.07730590332939755,
+        "selection": {
+          "matching": 571,
+          "positive": 560,
+          "fetched": 300,
+          "edited": 3,
+          "empty": 1,
+          "eligible": 296,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 16,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 24,
+              "recommended": 23,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 15,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 67,
+              "recommended": 64,
+              "hidden": 2
+            },
+            "No": {
+              "n": 13,
+              "recommended": 13,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 76,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 28,
+              "recommended": 26,
+              "hidden": 0
+            },
+            "No": {
+              "n": 52,
+              "recommended": 51,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-07",
+        "n": 80,
+        "recommended": 78,
+        "hidden": 5,
+        "positive_count": 57,
+        "negative_count": 6,
+        "neutral_count": 17,
+        "aspects": {
+          "Bugs & crashes": 1
+        },
+        "rate": 0.975,
+        "mixed": 0.0641025641025641,
+        "negative": 0.09908679603540804,
+        "selection": {
+          "matching": 583,
+          "positive": 578,
+          "fetched": 300,
+          "edited": 2,
+          "empty": 1,
+          "eligible": 297,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 14,
+              "recommended": 14,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 22,
+              "recommended": 22,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 22,
+              "recommended": 21,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 21,
+              "recommended": 21,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 67,
+              "recommended": 65,
+              "hidden": 5
+            },
+            "No": {
+              "n": 13,
+              "recommended": 13,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 77,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 78,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 23,
+              "recommended": 22,
+              "hidden": 0
+            },
+            "No": {
+              "n": 57,
+              "recommended": 56,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 78,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-14",
+        "n": 80,
+        "recommended": 78,
+        "hidden": 4,
+        "positive_count": 58,
+        "negative_count": 8,
+        "neutral_count": 14,
+        "aspects": {
+          "Bugs & crashes": 1
+        },
+        "rate": 0.975,
+        "mixed": 0.05128205128205128,
+        "negative": 0.09134202135610395,
+        "selection": {
+          "matching": 512,
+          "positive": 505,
+          "fetched": 300,
+          "edited": 5,
+          "empty": 1,
+          "eligible": 294,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 12,
+              "recommended": 12,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 23,
+              "recommended": 22,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 20,
+              "recommended": 20,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 72,
+              "recommended": 70,
+              "hidden": 4
+            },
+            "No": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 77,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 78,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 19,
+              "recommended": 19,
+              "hidden": 1
+            },
+            "No": {
+              "n": 61,
+              "recommended": 59,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 78,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-21",
+        "n": 80,
+        "recommended": 77,
+        "hidden": 5,
+        "positive_count": 58,
+        "negative_count": 6,
+        "neutral_count": 16,
+        "aspects": {
+          "Gameplay": 2,
+          "Performance": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.9625,
+        "mixed": 0.06493506493506493,
+        "negative": 0.09423725309898145,
+        "selection": {
+          "matching": 493,
+          "positive": 484,
+          "fetched": 300,
+          "edited": 1,
+          "empty": 1,
+          "eligible": 298,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 3,
+              "recommended": 2,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 15,
+              "recommended": 14,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 27,
+              "recommended": 27,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 20,
+              "recommended": 19,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 15,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 71,
+              "recommended": 69,
+              "hidden": 4
+            },
+            "No": {
+              "n": 9,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 76,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 25,
+              "recommended": 25,
+              "hidden": 1
+            },
+            "No": {
+              "n": 55,
+              "recommended": 52,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-28",
+        "n": 80,
+        "recommended": 79,
+        "hidden": 4,
+        "positive_count": 57,
+        "negative_count": 7,
+        "neutral_count": 16,
+        "aspects": {},
+        "rate": 0.9875,
+        "mixed": 0.05063291139240506,
+        "negative": 0.10550414435274433,
+        "selection": {
+          "matching": 506,
+          "positive": 500,
+          "fetched": 300,
+          "edited": 6,
+          "empty": 4,
+          "eligible": 290,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 36,
+              "recommended": 35,
+              "hidden": 3
+            },
+            "50–200h": {
+              "n": 22,
+              "recommended": 22,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 15,
+              "recommended": 15,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 72,
+              "recommended": 71,
+              "hidden": 4
+            },
+            "No": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 79,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 79,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 0
+            },
+            "No": {
+              "n": 57,
+              "recommended": 56,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 79,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-05",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 4,
+        "positive_count": 56,
+        "negative_count": 5,
+        "neutral_count": 19,
+        "aspects": {},
+        "rate": 1.0,
+        "mixed": 0.05,
+        "negative": 0.08024847825436154,
+        "selection": {
+          "matching": 545,
+          "positive": 535,
+          "fetched": 299,
+          "edited": 5,
+          "empty": 1,
+          "eligible": 293,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 16,
+              "recommended": 16,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 26,
+              "recommended": 26,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 19,
+              "recommended": 19,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 17,
+              "recommended": 17,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 69,
+              "recommended": 69,
+              "hidden": 4
+            },
+            "No": {
+              "n": 11,
+              "recommended": 11,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 2,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "No": {
+              "n": 78,
+              "recommended": 78,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 27,
+              "recommended": 27,
+              "hidden": 0
+            },
+            "No": {
+              "n": 53,
+              "recommended": 53,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-12",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 6,
+        "positive_count": 55,
+        "negative_count": 7,
+        "neutral_count": 18,
+        "aspects": {},
+        "rate": 1.0,
+        "mixed": 0.075,
+        "negative": 0.10085963869496481,
+        "selection": {
+          "matching": 476,
+          "positive": 469,
+          "fetched": 300,
+          "edited": 2,
+          "empty": 1,
+          "eligible": 297,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 6,
+              "recommended": 6,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 32,
+              "recommended": 32,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 17,
+              "recommended": 17,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 69,
+              "recommended": 69,
+              "hidden": 6
+            },
+            "No": {
+              "n": 11,
+              "recommended": 11,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 79,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 35,
+              "recommended": 35,
+              "hidden": 0
+            },
+            "No": {
+              "n": 45,
+              "recommended": 45,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-19",
+        "n": 80,
+        "recommended": 76,
+        "hidden": 6,
+        "positive_count": 59,
+        "negative_count": 9,
+        "neutral_count": 12,
+        "aspects": {
+          "Servers": 1,
+          "Gameplay": 1
+        },
+        "rate": 0.95,
+        "mixed": 0.07894736842105263,
+        "negative": 0.12489010488498024,
+        "selection": {
+          "matching": 476,
+          "positive": 464,
+          "fetched": 300,
+          "edited": 5,
+          "empty": 1,
+          "eligible": 294,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 3,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 11,
+              "recommended": 10,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 26,
+              "recommended": 26,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 25,
+              "recommended": 24,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 15,
+              "recommended": 15,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 71,
+              "recommended": 67,
+              "hidden": 4
+            },
+            "No": {
+              "n": 9,
+              "recommended": 9,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 76,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 76,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 26,
+              "recommended": 26,
+              "hidden": 1
+            },
+            "No": {
+              "n": 54,
+              "recommended": 50,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 76,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-26",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 1,
+        "positive_count": 59,
+        "negative_count": 2,
+        "neutral_count": 19,
+        "aspects": {
+          "Community": 1
+        },
+        "rate": 1.0,
+        "mixed": 0.0125,
+        "negative": 0.06351894822437316,
+        "selection": {
+          "matching": 465,
+          "positive": 458,
+          "fetched": 300,
+          "edited": 6,
+          "empty": 2,
+          "eligible": 292,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 3,
+              "recommended": 3,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 15,
+              "recommended": 15,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 15,
+              "recommended": 15,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 26,
+              "recommended": 26,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 21,
+              "recommended": 21,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 70,
+              "recommended": 70,
+              "hidden": 1
+            },
+            "No": {
+              "n": 10,
+              "recommended": 10,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 29,
+              "recommended": 29,
+              "hidden": 0
+            },
+            "No": {
+              "n": 51,
+              "recommended": 51,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-02",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 7,
+        "positive_count": 59,
+        "negative_count": 6,
+        "neutral_count": 15,
+        "aspects": {
+          "Balance & updates": 1
+        },
+        "rate": 1.0,
+        "mixed": 0.0875,
+        "negative": 0.10433980038505979,
+        "selection": {
+          "matching": 487,
+          "positive": 483,
+          "fetched": 300,
+          "edited": 6,
+          "empty": 1,
+          "eligible": 293,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 12,
+              "recommended": 12,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 18,
+              "recommended": 18,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 27,
+              "recommended": 27,
+              "hidden": 2
+            },
+            "200h+": {
+              "n": 22,
+              "recommended": 22,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 73,
+              "recommended": 73,
+              "hidden": 6
+            },
+            "No": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 79,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 0
+            },
+            "No": {
+              "n": 57,
+              "recommended": 57,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-09",
+        "n": 80,
+        "recommended": 79,
+        "hidden": 3,
+        "positive_count": 60,
+        "negative_count": 3,
+        "neutral_count": 17,
+        "aspects": {
+          "Gameplay": 2,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.9875,
+        "mixed": 0.0379746835443038,
+        "negative": 0.06915997065952979,
+        "selection": {
+          "matching": 511,
+          "positive": 502,
+          "fetched": 300,
+          "edited": 3,
+          "empty": 1,
+          "eligible": 296,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 10,
+              "recommended": 9,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 24,
+              "recommended": 24,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 27,
+              "recommended": 27,
+              "hidden": 2
+            },
+            "200h+": {
+              "n": 19,
+              "recommended": 19,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 67,
+              "recommended": 67,
+              "hidden": 3
+            },
+            "No": {
+              "n": 13,
+              "recommended": 12,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 78,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 79,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 27,
+              "recommended": 27,
+              "hidden": 0
+            },
+            "No": {
+              "n": 53,
+              "recommended": 52,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 79,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-16",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 2,
+        "positive_count": 70,
+        "negative_count": 1,
+        "neutral_count": 9,
+        "aspects": {
+          "Gameplay": 1
+        },
+        "rate": 1.0,
+        "mixed": 0.025,
+        "negative": 0.04030124403361697,
+        "selection": {
+          "matching": 462,
+          "positive": 452,
+          "fetched": 257,
+          "edited": 0,
+          "empty": 1,
+          "eligible": 256,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 10,
+              "recommended": 10,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 18,
+              "recommended": 18,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 31,
+              "recommended": 31,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 20,
+              "recommended": 20,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 71,
+              "recommended": 71,
+              "hidden": 1
+            },
+            "No": {
+              "n": 9,
+              "recommended": 9,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "No": {
+              "n": 79,
+              "recommended": 79,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 30,
+              "recommended": 30,
+              "hidden": 0
+            },
+            "No": {
+              "n": 50,
+              "recommended": 50,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-23",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 5,
+        "positive_count": 63,
+        "negative_count": 6,
+        "neutral_count": 11,
+        "aspects": {},
+        "rate": 1.0,
+        "mixed": 0.0625,
+        "negative": 0.09005169689771719,
+        "selection": {
+          "matching": 1069,
+          "positive": 1065,
+          "fetched": 300,
+          "edited": 3,
+          "empty": 3,
+          "eligible": 294,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 22,
+              "recommended": 22,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 4
+            },
+            "200h+": {
+              "n": 27,
+              "recommended": 27,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 71,
+              "recommended": 71,
+              "hidden": 5
+            },
+            "No": {
+              "n": 9,
+              "recommended": 9,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 0
+            },
+            "No": {
+              "n": 57,
+              "recommended": 57,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-30",
+        "n": 80,
+        "recommended": 80,
+        "hidden": 3,
+        "positive_count": 64,
+        "negative_count": 4,
+        "neutral_count": 12,
+        "aspects": {
+          "Gameplay": 1
+        },
+        "rate": 1.0,
+        "mixed": 0.0375,
+        "negative": 0.07508467787411063,
+        "selection": {
+          "matching": 486,
+          "positive": 475,
+          "fetched": 300,
+          "edited": 1,
+          "empty": 2,
+          "eligible": 297,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 11,
+              "recommended": 11,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 20,
+              "recommended": 20,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 23,
+              "recommended": 23,
+              "hidden": 2
+            },
+            "200h+": {
+              "n": 26,
+              "recommended": 26,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 69,
+              "recommended": 69,
+              "hidden": 3
+            },
+            "No": {
+              "n": 11,
+              "recommended": 11,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 24,
+              "recommended": 24,
+              "hidden": 0
+            },
+            "No": {
+              "n": 56,
+              "recommended": 56,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 80,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-12-07",
+        "n": 80,
+        "recommended": 77,
+        "hidden": 4,
+        "positive_count": 57,
+        "negative_count": 8,
+        "neutral_count": 15,
+        "aspects": {
+          "Gameplay": 2
+        },
+        "rate": 0.9625,
+        "mixed": 0.05194805194805195,
+        "negative": 0.10539923900796566,
+        "selection": {
+          "matching": 420,
+          "positive": 410,
+          "fetched": 292,
+          "edited": 0,
+          "empty": 2,
+          "eligible": 290,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 1,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 6,
+              "recommended": 6,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 26,
+              "recommended": 25,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 17,
+              "recommended": 16,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 29,
+              "recommended": 29,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 72,
+              "recommended": 69,
+              "hidden": 4
+            },
+            "No": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 22,
+              "recommended": 22,
+              "hidden": 0
+            },
+            "No": {
+              "n": 58,
+              "recommended": 55,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 77,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      }
+    ],
+    "device": "CUDA · NVIDIA GeForce RTX 4090",
+    "run": {
+      "new_reviews": 1280,
+      "cached_weeks": 0,
+      "elapsed_seconds": 21.36
+    },
+    "diagnostics_schema": "review-cohorts-1",
+    "diagnostics_captured_at": "2026-12-14T04:13:28.036294+00:00"
+  },
+  {
+    "appid": 570,
+    "name": "Dota 2",
+    "pipeline": "steam-en-v1-d616e2bdfc",
+    "analyzed_at": "2026-12-14T03:59:02.129437+00:00",
+    "weeks_requested": 16,
+    "per_week": 80,
+    "weekly": [
+      {
+        "start": "2026-08-24",
+        "n": 80,
+        "recommended": 62,
+        "hidden": 10,
+        "positive_count": 29,
+        "negative_count": 24,
+        "neutral_count": 27,
+        "aspects": {
+          "Community": 2,
+          "Fair play": 1,
+          "Servers": 1
+        },
+        "rate": 0.775,
+        "mixed": 0.16129032258064516,
+        "negative": 0.2929597103968263,
+        "selection": {
+          "matching": 797,
+          "positive": 571,
+          "fetched": 300,
+          "edited": 13,
+          "empty": 1,
+          "eligible": 286,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 4,
+              "recommended": 3,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 11,
+              "recommended": 9,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 14,
+              "recommended": 13,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 50,
+              "recommended": 37,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 10
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 40,
+              "recommended": 31,
+              "hidden": 1
+            },
+            "No": {
+              "n": 40,
+              "recommended": 31,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 10
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-08-31",
+        "n": 80,
+        "recommended": 64,
+        "hidden": 8,
+        "positive_count": 29,
+        "negative_count": 14,
+        "neutral_count": 37,
+        "aspects": {
+          "Community": 3,
+          "Matchmaking": 3
+        },
+        "rate": 0.8,
+        "mixed": 0.125,
+        "negative": 0.20227690350147895,
+        "selection": {
+          "matching": 993,
+          "positive": 790,
+          "fetched": 300,
+          "edited": 16,
+          "empty": 1,
+          "eligible": 283,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 4,
+              "recommended": 3,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 4,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 9,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 10,
+              "recommended": 9,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 53,
+              "recommended": 42,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 8
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 39,
+              "hidden": 2
+            },
+            "No": {
+              "n": 37,
+              "recommended": 25,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 64,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-07",
+        "n": 80,
+        "recommended": 60,
+        "hidden": 6,
+        "positive_count": 30,
+        "negative_count": 21,
+        "neutral_count": 29,
+        "aspects": {
+          "Servers": 2,
+          "Community": 2,
+          "Performance": 1,
+          "Bugs & crashes": 1,
+          "Matchmaking": 1,
+          "Fair play": 1
+        },
+        "rate": 0.75,
+        "mixed": 0.1,
+        "negative": 0.26990803351800424,
+        "selection": {
+          "matching": 825,
+          "positive": 610,
+          "fetched": 300,
+          "edited": 14,
+          "empty": 0,
+          "eligible": 286,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 5,
+              "recommended": 3,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 12,
+              "recommended": 10,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 5,
+              "recommended": 5,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 57,
+              "recommended": 42,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 6
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 37,
+              "recommended": 31,
+              "hidden": 0
+            },
+            "No": {
+              "n": 43,
+              "recommended": 29,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-14",
+        "n": 80,
+        "recommended": 62,
+        "hidden": 4,
+        "positive_count": 32,
+        "negative_count": 14,
+        "neutral_count": 34,
+        "aspects": {
+          "Community": 2,
+          "Performance": 1
+        },
+        "rate": 0.775,
+        "mixed": 0.06451612903225806,
+        "negative": 0.20071653935010544,
+        "selection": {
+          "matching": 796,
+          "positive": 577,
+          "fetched": 300,
+          "edited": 9,
+          "empty": 1,
+          "eligible": 290,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 6,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 13,
+              "recommended": 9,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 10,
+              "recommended": 9,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 50,
+              "recommended": 38,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 4
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 52,
+              "recommended": 44,
+              "hidden": 1
+            },
+            "No": {
+              "n": 28,
+              "recommended": 18,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 2,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 78,
+              "recommended": 62,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-21",
+        "n": 80,
+        "recommended": 62,
+        "hidden": 6,
+        "positive_count": 27,
+        "negative_count": 17,
+        "neutral_count": 36,
+        "aspects": {
+          "Community": 5,
+          "Bugs & crashes": 3,
+          "Pricing & purchases": 2,
+          "Balance & updates": 1,
+          "Gameplay": 1,
+          "Matchmaking": 1
+        },
+        "rate": 0.775,
+        "mixed": 0.0967741935483871,
+        "negative": 0.24322544390743134,
+        "selection": {
+          "matching": 707,
+          "positive": 536,
+          "fetched": 300,
+          "edited": 11,
+          "empty": 0,
+          "eligible": 289,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 6,
+              "recommended": 5,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 5,
+              "recommended": 4,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 60,
+              "recommended": 45,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 34,
+              "recommended": 30,
+              "hidden": 0
+            },
+            "No": {
+              "n": 46,
+              "recommended": 32,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 62,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-09-28",
+        "n": 80,
+        "recommended": 59,
+        "hidden": 6,
+        "positive_count": 29,
+        "negative_count": 16,
+        "neutral_count": 35,
+        "aspects": {
+          "Community": 2,
+          "Servers": 1,
+          "Matchmaking": 1,
+          "Fair play": 1
+        },
+        "rate": 0.7375,
+        "mixed": 0.1016949152542373,
+        "negative": 0.21382902357145211,
+        "selection": {
+          "matching": 663,
+          "positive": 509,
+          "fetched": 300,
+          "edited": 13,
+          "empty": 2,
+          "eligible": 285,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 4,
+              "recommended": 4,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 4,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 6,
+              "recommended": 6,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 9,
+              "recommended": 6,
+              "hidden": 3
+            },
+            "200h+": {
+              "n": 54,
+              "recommended": 39,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 6
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 45,
+              "recommended": 34,
+              "hidden": 0
+            },
+            "No": {
+              "n": 35,
+              "recommended": 25,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-05",
+        "n": 80,
+        "recommended": 66,
+        "hidden": 7,
+        "positive_count": 30,
+        "negative_count": 15,
+        "neutral_count": 35,
+        "aspects": {
+          "Matchmaking": 2,
+          "Gameplay": 1,
+          "Pricing & purchases": 1
+        },
+        "rate": 0.825,
+        "mixed": 0.10606060606060606,
+        "negative": 0.19816096303111408,
+        "selection": {
+          "matching": 817,
+          "positive": 634,
+          "fetched": 300,
+          "edited": 16,
+          "empty": 1,
+          "eligible": 283,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 8,
+              "recommended": 7,
+              "hidden": 2
+            },
+            "10–50h": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 12,
+              "recommended": 9,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 50,
+              "recommended": 40,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 7
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 43,
+              "recommended": 35,
+              "hidden": 2
+            },
+            "No": {
+              "n": 37,
+              "recommended": 31,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 66,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-12",
+        "n": 80,
+        "recommended": 60,
+        "hidden": 13,
+        "positive_count": 25,
+        "negative_count": 21,
+        "neutral_count": 34,
+        "aspects": {
+          "Community": 4,
+          "Matchmaking": 4,
+          "Performance": 1,
+          "Servers": 1,
+          "Pricing & purchases": 1,
+          "Bugs & crashes": 1
+        },
+        "rate": 0.75,
+        "mixed": 0.21666666666666667,
+        "negative": 0.2798922289366601,
+        "selection": {
+          "matching": 707,
+          "positive": 529,
+          "fetched": 299,
+          "edited": 9,
+          "empty": 0,
+          "eligible": 290,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 1,
+              "hidden": 1
+            },
+            "2–10h": {
+              "n": 7,
+              "recommended": 5,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 5,
+              "recommended": 5,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 13,
+              "recommended": 11,
+              "hidden": 4
+            },
+            "200h+": {
+              "n": 53,
+              "recommended": 38,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 13
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 13
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 13
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 41,
+              "recommended": 32,
+              "hidden": 2
+            },
+            "No": {
+              "n": 39,
+              "recommended": 28,
+              "hidden": 11
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 60,
+              "hidden": 13
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-19",
+        "n": 80,
+        "recommended": 59,
+        "hidden": 8,
+        "positive_count": 34,
+        "negative_count": 17,
+        "neutral_count": 29,
+        "aspects": {
+          "Fair play": 3,
+          "Gameplay": 2,
+          "Balance & updates": 2,
+          "Community": 1,
+          "Matchmaking": 1
+        },
+        "rate": 0.7375,
+        "mixed": 0.13559322033898305,
+        "negative": 0.2512199473567307,
+        "selection": {
+          "matching": 739,
+          "positive": 561,
+          "fetched": 300,
+          "edited": 18,
+          "empty": 1,
+          "eligible": 281,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 5,
+              "recommended": 3,
+              "hidden": 1
+            },
+            "10–50h": {
+              "n": 8,
+              "recommended": 8,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 8,
+              "recommended": 5,
+              "hidden": 1
+            },
+            "200h+": {
+              "n": 59,
+              "recommended": 43,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 8
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 31,
+              "recommended": 29,
+              "hidden": 0
+            },
+            "No": {
+              "n": 49,
+              "recommended": 30,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 8
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-10-26",
+        "n": 80,
+        "recommended": 57,
+        "hidden": 6,
+        "positive_count": 29,
+        "negative_count": 19,
+        "neutral_count": 32,
+        "aspects": {
+          "Community": 5,
+          "Balance & updates": 4,
+          "Matchmaking": 3,
+          "Bugs & crashes": 2,
+          "Gameplay": 1,
+          "Pricing & purchases": 1,
+          "Servers": 1,
+          "Fair play": 1
+        },
+        "rate": 0.7125,
+        "mixed": 0.10526315789473684,
+        "negative": 0.2609541931102285,
+        "selection": {
+          "matching": 625,
+          "positive": 460,
+          "fetched": 300,
+          "edited": 11,
+          "empty": 0,
+          "eligible": 289,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 3,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 5,
+              "recommended": 5,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 8,
+              "recommended": 6,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 5,
+              "recommended": 3,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 59,
+              "recommended": 42,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 57,
+              "hidden": 6
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 57,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 57,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 45,
+              "recommended": 39,
+              "hidden": 0
+            },
+            "No": {
+              "n": 35,
+              "recommended": 18,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 57,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-02",
+        "n": 80,
+        "recommended": 56,
+        "hidden": 7,
+        "positive_count": 27,
+        "negative_count": 24,
+        "neutral_count": 29,
+        "aspects": {
+          "Matchmaking": 7,
+          "Servers": 3,
+          "Fair play": 2,
+          "Community": 1,
+          "Bugs & crashes": 1,
+          "Gameplay": 1
+        },
+        "rate": 0.7,
+        "mixed": 0.125,
+        "negative": 0.30538001234235707,
+        "selection": {
+          "matching": 570,
+          "positive": 416,
+          "fetched": 300,
+          "edited": 11,
+          "empty": 0,
+          "eligible": 289,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 2,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 2,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 11,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 8,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 57,
+              "recommended": 40,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 7
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 32,
+              "recommended": 28,
+              "hidden": 0
+            },
+            "No": {
+              "n": 48,
+              "recommended": 28,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-09",
+        "n": 80,
+        "recommended": 59,
+        "hidden": 4,
+        "positive_count": 31,
+        "negative_count": 17,
+        "neutral_count": 32,
+        "aspects": {
+          "Matchmaking": 3,
+          "Community": 2,
+          "Performance": 1,
+          "Fair play": 1,
+          "Servers": 1
+        },
+        "rate": 0.7375,
+        "mixed": 0.06779661016949153,
+        "negative": 0.2417942076397594,
+        "selection": {
+          "matching": 674,
+          "positive": 488,
+          "fetched": 300,
+          "edited": 17,
+          "empty": 0,
+          "eligible": 283,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 1,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 5,
+              "recommended": 4,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 7,
+              "recommended": 5,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 6,
+              "recommended": 6,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 61,
+              "recommended": 44,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 4
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 40,
+              "recommended": 32,
+              "hidden": 1
+            },
+            "No": {
+              "n": 40,
+              "recommended": 27,
+              "hidden": 3
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 59,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-16",
+        "n": 80,
+        "recommended": 56,
+        "hidden": 9,
+        "positive_count": 26,
+        "negative_count": 23,
+        "neutral_count": 31,
+        "aspects": {
+          "Community": 4,
+          "Bugs & crashes": 2,
+          "Matchmaking": 2,
+          "Gameplay": 1,
+          "Servers": 1,
+          "Fair play": 1
+        },
+        "rate": 0.7,
+        "mixed": 0.16071428571428573,
+        "negative": 0.3041835391311906,
+        "selection": {
+          "matching": 661,
+          "positive": 492,
+          "fetched": 300,
+          "edited": 5,
+          "empty": 0,
+          "eligible": 295,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 4,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 6,
+              "recommended": 4,
+              "hidden": 2
+            },
+            "10–50h": {
+              "n": 9,
+              "recommended": 6,
+              "hidden": 1
+            },
+            "50–200h": {
+              "n": 8,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 53,
+              "recommended": 37,
+              "hidden": 6
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 9
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 39,
+              "recommended": 30,
+              "hidden": 2
+            },
+            "No": {
+              "n": 41,
+              "recommended": 26,
+              "hidden": 7
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 56,
+              "hidden": 9
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-23",
+        "n": 80,
+        "recommended": 74,
+        "hidden": 1,
+        "positive_count": 50,
+        "negative_count": 7,
+        "neutral_count": 23,
+        "aspects": {
+          "Community": 2
+        },
+        "rate": 0.925,
+        "mixed": 0.013513513513513514,
+        "negative": 0.11002555046579801,
+        "selection": {
+          "matching": 2690,
+          "positive": 2337,
+          "fetched": 300,
+          "edited": 1,
+          "empty": 0,
+          "eligible": 299,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 5,
+              "recommended": 5,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 1,
+              "recommended": 1,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 24,
+              "recommended": 23,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 43,
+              "recommended": 38,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 74,
+              "hidden": 1
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 74,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 74,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 56,
+              "recommended": 54,
+              "hidden": 0
+            },
+            "No": {
+              "n": 24,
+              "recommended": 20,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 74,
+              "hidden": 1
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-11-30",
+        "n": 80,
+        "recommended": 63,
+        "hidden": 2,
+        "positive_count": 47,
+        "negative_count": 14,
+        "neutral_count": 19,
+        "aspects": {
+          "Fair play": 2,
+          "Matchmaking": 2,
+          "Bugs & crashes": 1,
+          "Balance & updates": 1,
+          "Community": 1
+        },
+        "rate": 0.7875,
+        "mixed": 0.031746031746031744,
+        "negative": 0.18333107617800123,
+        "selection": {
+          "matching": 1415,
+          "positive": 1232,
+          "fetched": 300,
+          "edited": 2,
+          "empty": 2,
+          "eligible": 296,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 7,
+              "recommended": 7,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 2,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 21,
+              "recommended": 21,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 9,
+              "recommended": 8,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 41,
+              "recommended": 25,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 2
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 55,
+              "recommended": 49,
+              "hidden": 0
+            },
+            "No": {
+              "n": 25,
+              "recommended": 14,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 63,
+              "hidden": 2
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      },
+      {
+        "start": "2026-12-07",
+        "n": 80,
+        "recommended": 65,
+        "hidden": 5,
+        "positive_count": 40,
+        "negative_count": 12,
+        "neutral_count": 28,
+        "aspects": {
+          "Fair play": 2,
+          "Matchmaking": 1,
+          "Bugs & crashes": 1,
+          "Performance": 1,
+          "Gameplay": 1
+        },
+        "rate": 0.8125,
+        "mixed": 0.07692307692307693,
+        "negative": 0.1723299438104732,
+        "selection": {
+          "matching": 694,
+          "positive": 549,
+          "fetched": 300,
+          "edited": 0,
+          "empty": 2,
+          "eligible": 298,
+          "sampled": 80
+        },
+        "cohorts": {
+          "playtime": {
+            "<2h": {
+              "n": 3,
+              "recommended": 2,
+              "hidden": 0
+            },
+            "2–10h": {
+              "n": 6,
+              "recommended": 6,
+              "hidden": 0
+            },
+            "10–50h": {
+              "n": 19,
+              "recommended": 18,
+              "hidden": 0
+            },
+            "50–200h": {
+              "n": 5,
+              "recommended": 5,
+              "hidden": 0
+            },
+            "200h+": {
+              "n": 47,
+              "recommended": 34,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "steam_purchase": {
+            "Yes": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 5
+            },
+            "No": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "received_for_free": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "written_during_early_access": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "brief": {
+            "Yes": {
+              "n": 56,
+              "recommended": 47,
+              "hidden": 1
+            },
+            "No": {
+              "n": 24,
+              "recommended": 18,
+              "hidden": 4
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          },
+          "repeated": {
+            "Yes": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            },
+            "No": {
+              "n": 80,
+              "recommended": 65,
+              "hidden": 5
+            },
+            "Unknown": {
+              "n": 0,
+              "recommended": 0,
+              "hidden": 0
+            }
+          }
+        }
+      }
+    ],
+    "device": "CUDA · NVIDIA GeForce RTX 4090",
+    "run": {
+      "new_reviews": 1280,
+      "cached_weeks": 0,
+      "elapsed_seconds": 17.83
+    },
+    "diagnostics_schema": "review-cohorts-1",
+    "diagnostics_captured_at": "2026-12-14T04:13:09.643623+00:00"
+  }
+]
